@@ -1,0 +1,9 @@
+py-clob-client>=0.14.0
+web3>=6.0.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+newsapi-python>=0.2.7
+vaderSentiment>=3.3.2
+pandas>=2.0.0
+ta>=0.11.0
+schedule>=1.2.0
